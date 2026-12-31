@@ -1,0 +1,11 @@
+{
+  "metric": "topiq",
+  "train_time_sec": 501.43155456194654,
+  "n_epoch": 5,
+  "batch_size": 8,
+  "lr": 0.001,
+  "train_eps": 0.1,
+  "path_train": "./data/COCO_train_9999/",
+  "max_images": null,
+  "seed": 0
+}

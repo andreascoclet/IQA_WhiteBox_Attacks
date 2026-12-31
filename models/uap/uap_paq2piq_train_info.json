@@ -1,0 +1,11 @@
+{
+  "metric": "paq2piq",
+  "train_time_sec": 168.14724242221564,
+  "n_epoch": 5,
+  "batch_size": 8,
+  "lr": 0.001,
+  "train_eps": 0.1,
+  "path_train": "./data/COCO_train_9999/",
+  "max_images": null,
+  "seed": 0
+}

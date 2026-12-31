@@ -1,0 +1,16 @@
+# Install PyTorch for your CUDA version first if needed: https://pytorch.org/get-started/locally/
+torch>=2.0
+torchvision>=0.15
+pyiqa>=0.1.13
+torchmetrics>=1.0
+opencv-python>=4.7
+scipy>=1.10
+numpy>=1.24,<2.0
+pandas>=2.0
+scikit-learn>=1.2
+matplotlib>=3.7
+seaborn>=0.12
+tabulate>=0.9
+tqdm>=4.65
+requests>=2.28
+Pillow>=9.5
